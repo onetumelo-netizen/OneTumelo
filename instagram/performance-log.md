@@ -17,9 +17,12 @@ Metrics are lifetime values read from Instagram Insights at the time of the next
 
 | Date | Post | Format | Reach | Views | Likes | Comments | Saves | Shares | Follower change | What I changed next time & why |
 |------|------|--------|------:|------:|------:|---------:|------:|-------:|----------------:|--------------------------------|
-| 2026-12-09 | day01 | Carousel | (fill next run) | | | | | | | First automated post; no reel yet. |
+| 2026-12-09 | day01 | Carousel | 1 | 1 | 0 | 0 | 0 | 0 | 0 (114 → 114) | First automated post; no reel yet. |
+| 2026-12-10 | day02 | Reel ([link](https://www.instagram.com/reel/Dgws72XB9vF/)) | | | | | | | | Posted reel first: past reels reach 104–157 vs day01 carousel 1. Hook now a direct "Stop scrolling if you're 13–19…" callout (that hook style got the most likes, 5). CTA: dropped "save this" (0 saves on day01) for a send-to-a-friend line + one-word comment question. Hashtags: +#youngscientists #STEMeducation #Botswana. |
+| 2026-12-10 | day02 | Carousel ([link](https://www.instagram.com/p/DgwtDUUlU9o/)) | | | | | | | | Same caption as reel; no music (API limit). |
 
 ## Music used
 
 | Date | Post | Track |
 |------|------|-------|
+| 2026-12-10 | day02 | Bright Steps (bright-steps.m4a) |
