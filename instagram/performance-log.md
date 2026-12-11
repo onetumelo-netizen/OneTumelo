@@ -17,12 +17,15 @@ Metrics are lifetime values read from Instagram Insights at the time of the next
 
 | Date | Post | Format | Reach | Views | Likes | Comments | Saves | Shares | Follower change | What I changed next time & why |
 |------|------|--------|------:|------:|------:|---------:|------:|-------:|----------------:|--------------------------------|
-| 2026-12-09 | day01 | Carousel | 1 | 1 | 0 | 0 | 0 | 0 | 0 (114 → 114) | First automated post; no reel yet. |
-| 2026-12-10 | day02 | Reel ([link](https://www.instagram.com/reel/Dgws72XB9vF/)) | | | | | | | | Posted reel first: past reels reach 104–157 vs day01 carousel 1. Hook now a direct "Stop scrolling if you're 13–19…" callout (that hook style got the most likes, 5). CTA: dropped "save this" (0 saves on day01) for a send-to-a-friend line + one-word comment question. Hashtags: +#youngscientists #STEMeducation #Botswana. |
-| 2026-12-10 | day02 | Carousel ([link](https://www.instagram.com/p/DgwtDUUlU9o/)) | | | | | | | | Same caption as reel; no music (API limit). |
+| 2026-12-09 | day01 | Carousel | 1 | 2 | 0 | 0 | 0 | 0 | 0 (114 → 114) | First automated post; no reel yet. |
+| 2026-12-10 | day02 | Reel ([link](https://www.instagram.com/reel/Dgws72XB9vF/)) | 3 | 3 | 0 | 0 | 0 | 0 | 0 (114 → 114) | Posted reel first: past reels reach 104–157 vs day01 carousel 1. Hook now a direct "Stop scrolling if you're 13–19…" callout (that hook style got the most likes, 5). CTA: dropped "save this" (0 saves on day01) for a send-to-a-friend line + one-word comment question. Hashtags: +#youngscientists #STEMeducation #Botswana. |
+| 2026-12-10 | day02 | Carousel ([link](https://www.instagram.com/p/DgwtDUUlU9o/)) | 4 | 15 | 0 | 0 | 0 | 0 | 0 (114 → 114) | Same caption as reel; no music (API limit). |
+| 2026-12-11 | day03 | Reel ([link](https://www.instagram.com/reel/DgzRvzYCdZi/)) | | | | | | | | Hook back to a parent-direct "Stop scrolling if your child reads fast": the parent version of that hook is the account's best-liked reel (5 likes) while day02's teen version got 0. CTA: open one-word question got 0 comments on day02 (reach 3–4), so swapped for a two-option question ("speed reader or slow savourer?") plus send-to-a-parent line. Hashtags: dropped broad tags (#STEM #science gave reach 3–4) for niche parent/reading tags. Note day02 carousel got 15 views from 4 accounts (people swipe all slides) vs reel 3 views. |
+| 2026-12-11 | day03 | Carousel ([link](https://www.instagram.com/p/DgzRy-ylYC4/)) | | | | | | | | Same caption as reel; no music (API limit). |
 
 ## Music used
 
 | Date | Post | Track |
 |------|------|-------|
 | 2026-12-10 | day02 | Bright Steps (bright-steps.m4a) |
+| 2026-12-11 | day03 | Dream Keys (dream-keys.m4a) |
