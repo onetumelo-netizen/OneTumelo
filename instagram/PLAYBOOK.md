@@ -42,7 +42,7 @@ Written 2026-12-12 from research on @theafnankhalifa, @iamhoniakader, Maria Wend
 ### Caption
 - Keep it short. Line 1 is the hook. One's middle text stays as written.
 - **CTA:** one specific, easy comment prompt. Prefer an **either/or or a one-word answer** ("Comment 🔥 if…", "speed reader or slow savourer?").
-- **Keyword-comment CTA ("Comment SEED and I'll send you…")** is the biggest comment driver in the research. Use it only once `instagram/dm-freebies.md` exists and lists that keyword with what is sent. Otherwise it's a promise nobody keeps.
+- **Keyword-comment CTA** (biggest comment driver in the research): "Comment BOOK to join the waitlist…". Only for keywords in `instagram/dm-freebies.md` whose link is live (not PENDING). The daily task answers every keyword comment with a public reply pointing to the link in bio.
 - Also invite a **send/share** ("send this to a parent who…"), because shares drive reach to non-followers.
 - **Hashtags:** 3–5 niche tags plus #InaleInstituteLabs (max 8). Big broad tags (#STEM, #science) did nothing here.
 
