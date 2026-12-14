@@ -3,6 +3,19 @@
 The daily 7:00 task reads this file before every post, audits the draft against the checklist below, and rewrites until it passes.
 Written 2026-12-12 from research on @theafnankhalifa, @iamhoniakader, Maria Wendt's faceless-reels material, faceless-growth case studies, and this account's own numbers.
 
+## Niche realignment (2026-12-14) — overrides the audience guidance below
+
+One confirmed the niche: **a children's bedtime story book for kids aged 5–10**. The profile and grid were speaking to climate, STEM parenting and teens at once, so viewers could not tell what following gets them (28 days to 14 Dec: 14 accounts reached, 1 profile visit, 1 link tap, 0 follows). Full research: the "INALE Instagram profile and strategy realignment" doc.
+
+- **Audience for every post:** parents of children aged 5–10, at the bedtime moment. No teen-targeted posts, no financial literacy, no startups. Teen posts day24, day15, day12 and the startup post day22 were removed from the schedule.
+- **Positioning line:** "bedtime stories that grow curious kids". Inale's questions, her village and the sun are the curiosity angle; the story comes first, the lesson second.
+- **On-screen hook:** speak to tonight's bedtime, not to parenting in general. Examples: "Tonight's story: a girl with no electricity and one big question" · "Your 6-year-old will ask you this after tonight's story" · "A 60-second bedtime story about Inale and the sun". Every hook-bank type below still applies, rewritten for the bedtime moment.
+- **Caption line 1 on reframed parent posts (day10, day05):** tie the skill to story time (e.g. "After tonight's story, try this with your quiet child"). One's middle text stays unchanged.
+- **CTA set:** a one-emoji question about the story ("Does your child want part 2 tomorrow? Comment 🌙"); a save prompt on carousels ("Save this for tonight's story time"); the STORY/BOOK keyword only when its link is live in dm-freebies.md.
+- **Hashtags (3–5 plus #InaleInstituteLabs):** #bedtimestories #bedtimestory #kidsbooks #picturebooks #storytime #readaloud #africankidlit. Drop STEM, teen, leadership and general parenting tags.
+- **Benchmarks (read 2026-12-14):** @learn_englishwithjamie 386,604 followers, faceless narrated "Short Stories in Slow English", 5,571–12,945 views per story; @baby.englishwithmia 227,375, fables 5,726–26,068; @maistorybooklibrary 639,392, picture-book picks 19,772–49,556; @getclassmonitor "Comment STORY to unlock the free printable" 213 comments on 923 views. The story itself is the content, in a named series.
+- **Weekly re-audit queries** (replace the parenting ones): "bedtime story for kids", "picture book read aloud", "kids bedtime stories".
+
 ## What the research showed
 
 **The three creators the brief names are all face-on personal brands.** The face doesn't carry over to a faceless page. What does carry over is how they write hooks, captions and calls to action.
