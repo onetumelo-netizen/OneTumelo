@@ -37,6 +37,9 @@ Written 2026-12-12 from research on @theafnankhalifa, @iamhoniakader, Maria Wend
 - **Call-out:** "Stop scrolling if your child [specific behaviour]."
 - **Contrarian:** "Stop telling your child to be realistic."
 - **Mistake / fear:** "The question that kills a child's dream in 3 seconds."
+- **Screen-time tension** (weekly re-audit 2026-12-14; 5 of the top 10 niche reels): phone/screen moments between parent and child. @lewishowes 175,201 plays, @drbeckyatgoodinside 50,955 ("You know that moment when you start to say something to your teen about their phone…"), @dr.siggie 45,644, @dr.surbhi_bhaiya_parenting 7,329, @melissajoyliving 4,219. Use only when the post's topic touches screens/feeds (e.g. day19-style media posts).
+- **Ultra-short loop** (re-audit 2026-12-14; recurring in faceless/text reels): 8–13 s reels with one line of text, made to rewatch: @sweettoothteaching 7,776 plays (9 s), @randomhousekids 4,579 (8 s), @melissajoyliving 4,219 (13 s). Consider passing a shorter seconds_per_slide to make_reel.sh if 16 s reels keep stalling.
+- Re-audit 2026-12-14 also saw "Send this to a parent who needs to hear it" as caption line 1 (@readingroots.uk, 2,790 plays) and a keyword CTA ("Comment 'screen'", @dr.surbhi_bhaiya_parenting, 84 comments on 7,329 plays) — keeps confirming the send-prompt and keyword-CTA rules.
 - Only use facts from the post and One's real story (Jwaneng Mine energy manager, the book *The Story of Inale: The Dream Chaser*, Serowe, Botswana). Never invent numbers or results.
 
 ### Caption
