@@ -45,10 +45,18 @@ The Higgsfield CDN may be blocked from your own shell, so do downloading, render
 3. Upload each slide with `upload_local_file` and keep each `s3key`.
 4. Check the cover: render a small contact sheet and confirm with `smart_file_extract` (or by reading the slide text you wrote) that no text runs off the slide.
 
+## Lead magnet (free cheat sheet)
+
+`FREEBIE_LINK: PENDING`
+
+The free "Air fryer protein cheat sheet" (one printable page: temp, time, turn and done temperature for 15 kit foods) sits one step before the paid challenge. Cold viewers get the freebie; the freebie's footer sells the 30 days. Its keyword is **TEMPS**.
+- While `FREEBIE_LINK` is `PENDING`, use the PLAN-only CTA lines below and never mention the cheat sheet.
+- Once One replaces `PENDING` with a live link, use the TEMPS CTA lines. PLAN still works for anyone who wants the paid challenge.
+
 ## Caption template
 
 ```
-<hook, same idea as the cover>
+<line 1: hook + the dish's searchable name, under 125 characters, e.g. "Air fryer turkey meatballs: 8 juicy ones, 9 minutes, zero pans.">
 
 <1–2 lines: protein/time fact from the kit + why it works>
 
@@ -57,18 +65,32 @@ The Higgsfield CDN may be blocked from your own shell, so do downloading, render
 
 <the kit's common mistake as a one-line tip>
 
-Day {n} of the 30-Day Air Fryer High Protein Challenge. Comment PLAN and I'll send you the link 💌
-<save or share prompt naming a person, e.g. "Send it to the mom who always asks what's for dinner.">
+<CTA line (see below)>
+<save prompt naming a moment + send prompt naming a person, e.g. "Save it for Thursday night. Send it to the mom who always asks what's for dinner.">
 
-<8 hashtags, niche first, e.g. #highproteinmeals #airfryerrecipes #mealprepformoms #familydinnerideas …>
+<keyword line: one plain sentence a mom would type into Instagram search, e.g. "Easy high-protein air fryer dinner for busy moms and picky kids.">
+
+<exactly 5 hashtags>
 ```
 
-Under 2,200 characters.
+**CTA line:**
+- `FREEBIE_LINK` pending: `Day {n} of the 30-Day Air Fryer High Protein Challenge. Comment PLAN and I'll send you the link 💌`
+- `FREEBIE_LINK` live: `Want every temp and time on one free page? Comment TEMPS and I'll send you my air fryer protein cheat sheet 💌 (Day {n} of the 30-Day Challenge: comment PLAN for all 30.)`
+
+**Instagram search (it now ranks on words, not hashtags):**
+- The dish's plain name ("air fryer salmon", "high protein chicken breast") goes in caption line 1 and in the cover title or kicker when it fits.
+- Instagram allows at most **5 hashtags** per post (since December 2025). Use 3 niche tags about the dish or format plus 2 audience tags. Rotate the audience tags; don't repeat the same 5 two days running. Examples: niche `#airfryersalmon #turkeymeatballs #highproteindinner #airfryerrecipes #proteinmealprep`; audience `#mealprepformoms #familydinnerideas #busymomlife #kidfriendlymeals #easyweeknightdinner`.
+
+**Save and share prompts:** saves and sends push a post to people who don't follow you. Each caption gets one save prompt naming a moment (Sunday prep, a busy Thursday, the next grocery run) and one send prompt naming a person (the mom who always asks what's for dinner, your gym friend, your partner who cooks). Don't reuse yesterday's wording (check `log.md`'s permalink caption).
+
+Under 2,200 characters. Every fact still comes from the kit.
 
 ## Publishing
 
 1. Duplicate check: `INSTAGRAM_GET_IG_USER_MEDIA` (me, limit 5). If a post from the last 20 hours starts with the same first line, stop.
-2. `INSTAGRAM_CREATE_CAROUSEL_CONTAINER` (ig_user_id 30021319927474522, `child_image_files` = slides in order, `image/jpeg`, with their s3keys, plus the caption).
+2. `INSTAGRAM_CREATE_CAROUSEL_CONTAINER` (ig_user_id 30021319927474522, `child_image_files` = slides in order, `image/jpeg`, with their s3keys, plus the caption). (Planned, not yet active: per-slide alt text via `INSTAGRAM_POST_IG_USER_MEDIA` children. It needs the scheduled task's prompt updated first.)
 3. `INSTAGRAM_POST_IG_USER_MEDIA_PUBLISH` (max_wait_seconds 120).
-4. `INSTAGRAM_POST_IG_MEDIA_COMMENTS` on the new post: "Want the other 29 days? Comment PLAN 👇"
+4. `INSTAGRAM_POST_IG_MEDIA_COMMENTS` on the new post:
+   - `FREEBIE_LINK` pending: "Want the other 29 days? Comment PLAN 👇"
+   - `FREEBIE_LINK` live: "Free cheat sheet with every temp and time: comment TEMPS 👇 All 30 days: comment PLAN"
 5. Append to `log.md`: `| date | kit day | hook | hook type | permalink |`. Set the queue entry's `status` to `posted` and add its permalink. Commit and push to main.
