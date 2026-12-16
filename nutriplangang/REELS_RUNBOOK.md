@@ -1,6 +1,6 @@
 # @nutriplangang Reels runbook
 
-Reels post three times a day at 11:47, 17:47 and 20:47 Europe/Berlin. They are separate from the 7:00 carousel (see RUNBOOK.md).
+Reels post three times a day at 11:47, 17:47 and 20:47 Europe/Berlin. The 7:00 carousel task (RUNBOOK.md) was paused on 2026-12-16 at One's request.
 
 Files in this folder:
 - `reels_queue.json`: one entry per Reel. `post_at` is Europe/Berlin time. `video_url` is the finished MP4 (9:16, music already mixed in, on-screen text burned in). `status` is `ready` or `posted`.
