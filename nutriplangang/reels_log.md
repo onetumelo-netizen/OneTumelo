@@ -3,3 +3,4 @@
 | Posted (Berlin) | Reel | Title | Permalink |
 |---|---|---|---|
 | 2026-12-17 11:47 | reel01-chicken-breast | High-protein air fryer chicken breast | https://www.instagram.com/reel/DhDAG9SvZ2-/ |
+| 2026-12-17 17:47 | reel02-steak-bites | Crispy air fryer sirloin steak bites | https://www.instagram.com/reel/DhDpK7nRihX/ |
