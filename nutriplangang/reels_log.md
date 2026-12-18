@@ -7,3 +7,4 @@
 | 2026-12-17 20:47 | reel03-five-dinners | 5 high-protein air fryer dinners for next week | https://www.instagram.com/reel/DhD9w1mN8ug/ |
 | 2026-12-18 11:47 | reel04-shrimp-skewers | Air fryer Greek yogurt shrimp skewers | https://www.instagram.com/reel/DhFkydFQE5_/ |
 | 2026-12-18 17:47 | reel05-yogurt-chicken-bites | Greek yogurt air fryer chicken bites | https://www.instagram.com/reel/DhGN-yUKGdK/ |
+| 2026-12-18 20:47 | reel06-beef-kofta | Lean beef kofta skewers in the air fryer | https://www.instagram.com/reel/DhGijz7JKHX/ |
