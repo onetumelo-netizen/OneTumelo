@@ -8,3 +8,4 @@
 | 2026-12-18 11:47 | reel04-shrimp-skewers | Air fryer Greek yogurt shrimp skewers | https://www.instagram.com/reel/DhFkydFQE5_/ |
 | 2026-12-18 17:47 | reel05-yogurt-chicken-bites | Greek yogurt air fryer chicken bites | https://www.instagram.com/reel/DhGN-yUKGdK/ |
 | 2026-12-18 20:47 | reel06-beef-kofta | Lean beef kofta skewers in the air fryer | https://www.instagram.com/reel/DhGijz7JKHX/ |
+| 2026-12-19 11:47 | reel07-egg-cups | Air fryer cottage cheese egg cups | https://www.instagram.com/reel/DhIJpO8Bf18/ |
