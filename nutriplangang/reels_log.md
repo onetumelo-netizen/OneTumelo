@@ -9,3 +9,4 @@
 | 2026-12-18 17:47 | reel05-yogurt-chicken-bites | Greek yogurt air fryer chicken bites | https://www.instagram.com/reel/DhGN-yUKGdK/ |
 | 2026-12-18 20:47 | reel06-beef-kofta | Lean beef kofta skewers in the air fryer | https://www.instagram.com/reel/DhGijz7JKHX/ |
 | 2026-12-19 11:47 | reel07-egg-cups | Air fryer cottage cheese egg cups | https://www.instagram.com/reel/DhIJpO8Bf18/ |
+| 2026-12-19 17:47 | reel08-sweet-chili-pork | Sweet chili pork bites in the air fryer | https://www.instagram.com/reel/DhIyx2TvWOy/ |
