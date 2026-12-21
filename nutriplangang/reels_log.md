@@ -14,3 +14,4 @@
 | 2026-12-20 11:47 | reel10-garlic-edamame | Crunchy garlic air fryer edamame | https://www.instagram.com/reel/DhKuWLZSxMF/ |
 | 2026-12-20 17:47 | reel11-turkey-meatballs | Juicy air fryer turkey meatballs | https://www.instagram.com/reel/DhLXjbHuDWr/ |
 | 2026-12-20 20:47 | reel12-crispy-salmon | Crispy-skin lemon garlic salmon | https://www.instagram.com/reel/DhLsKmgx1bT/ |
+| 2026-12-21 11:47 | reel13-egg-frittata | Air fryer high-protein egg frittata | https://www.instagram.com/reel/DhNTJeHqi1l/ |
