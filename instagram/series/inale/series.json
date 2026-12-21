@@ -1,36 +1,149 @@
 {
   "series": "The Story of Inale",
   "source": "The Story of Inale: The Dream Chaser, by One Tumelo (2025). Narration keeps the book's events, names and words; only hooks and cliffhangers are added.",
-  "voice": {"provider": "elevenlabs", "voice_id": "XrExE9yKIg1WjnnlVkGX", "name": "Matilda", "model_id": "eleven_multilingual_v2", "settings": {"stability": 0.5, "similarity_boost": 0.75, "style": 0.15, "use_speaker_boost": true}},
+  "voice": {
+    "provider": "elevenlabs",
+    "voice_id": "XrExE9yKIg1WjnnlVkGX",
+    "name": "Matilda",
+    "model_id": "eleven_multilingual_v2",
+    "settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.75,
+      "style": 0.15,
+      "use_speaker_boost": true
+    }
+  },
   "parts": [
     {
       "part": 1,
       "hook": "One girl in Serowe stood out. Not for being loud.",
       "segments": [
-        {"img": "book-6_1.jpg", "text": "In a small village in Botswana, one little girl stood out. Not because she was the loudest. Not because she was the fastest."},
-        {"img": "book-4_1.jpg", "text": "This is Serowe. A place of vibrant sunsets and whispering winds, where the laughter of children mingles with the bleats of goats."},
-        {"img": "alt-village-smile.jpg", "text": "And this is Inale. She is seven years old, with bright eyes that seem to sparkle with the sunlight."},
-        {"img": "book-10_1.jpg", "text": "Every day after school, while the other children played games or helped with chores, you could find Inale in one place. Under the broad shade of a baobab tree, her nose buried in a book."},
-        {"img": "book-8_1.jpg", "text": "It all started when her mother, Sarabi, brought home a worn-out storybook from the town library. Its pages were faded. Its cover was torn. But to Inale, it was a treasure chest."},
-        {"img": "book-12_1.jpg", "text": "She read about towering mountains. Endless oceans. Inventions that changed people's lives."},
-        {"img": "alt-mountains-orange.jpg", "text": "But most of all, she read about people who dared to dream, and made their dreams come true."},
-        {"img": "book-22_1.jpg", "text": "And one afternoon, under her favourite tree, Inale had a dream of her own. A dream so big, she didn't know if she could do it."},
-        {"img": "book-1_1.jpg", "text": "Part two, tomorrow night."}
+        {
+          "img": "book-6_1.jpg",
+          "text": "In a small village in Botswana, one little girl stood out. Not because she was the loudest. Not because she was the fastest."
+        },
+        {
+          "img": "book-4_1.jpg",
+          "text": "This is Serowe. A place of vibrant sunsets and whispering winds, where the laughter of children mingles with the bleats of goats."
+        },
+        {
+          "img": "alt-village-smile.jpg",
+          "text": "And this is Inale. She is seven years old, with bright eyes that seem to sparkle with the sunlight."
+        },
+        {
+          "img": "book-10_1.jpg",
+          "text": "Every day after school, while the other children played games or helped with chores, you could find Inale in one place. Under the broad shade of a baobab tree, her nose buried in a book."
+        },
+        {
+          "img": "book-8_1.jpg",
+          "text": "It all started when her mother, Sarabi, brought home a worn-out storybook from the town library. Its pages were faded. Its cover was torn. But to Inale, it was a treasure chest."
+        },
+        {
+          "img": "book-12_1.jpg",
+          "text": "She read about towering mountains. Endless oceans. Inventions that changed people's lives."
+        },
+        {
+          "img": "alt-mountains-orange.jpg",
+          "text": "But most of all, she read about people who dared to dream, and made their dreams come true."
+        },
+        {
+          "img": "book-22_1.jpg",
+          "text": "And one afternoon, under her favourite tree, Inale had a dream of her own. A dream so big, she didn't know if she could do it."
+        },
+        {
+          "img": "book-1_1.jpg",
+          "text": "Part two, tomorrow night."
+        }
       ],
-      "caption": "One girl in Serowe stood out. Not because she was the loudest, but because she could not stop wondering. 🌙\n\nThis is Part 1 of The Story of Inale: The Dream Chaser, a bedtime story about a seven-year-old in Botswana with a dream as big as the sky.\n\nWhat do you think Inale's big dream is? Comment ☀️ if you think you know.\n\nSend this to the parent who does bedtime tonight, and follow so your little one doesn't miss Part 2.\n\n#bedtimestories #bedtimestory #storytime #africankidlit #kidsbooks #InaleInstituteLabs"
+      "caption": "One girl in Serowe stood out. Not because she was the loudest, but because she could not stop wondering. 🌙\n\nThis is Part 1 of The Story of Inale: The Dream Chaser, a bedtime story about a seven-year-old in Botswana with a dream as big as the sky.\n\nWhat do you think Inale's big dream is? Comment ☀️ if you think you know.\n\nSend this to the parent who does bedtime tonight, and follow so your little one doesn't miss Part 2.\n\n#bedtimestories #bedtimestory #storytime #africankidlit #kidsbooks #InaleInstituteLabs",
+      "clips": [
+        "reading-magic-wave.mp4",
+        "baobab-branches-sky.mp4",
+        "baobab-sun-canopy.mp4",
+        "baobab-sunburst.mp4",
+        "reading-magic-wide.mp4"
+      ],
+      "carousel": [
+        {
+          "img": "pic-walking-with-book.jpg",
+          "focus": 0.5,
+          "kind": "cover",
+          "text": "In Serowe, one girl stood out. Not because she was the loudest."
+        },
+        {
+          "img": "pic-serowe-village.jpg",
+          "focus": 0.62,
+          "text": "This is Serowe, a village of vibrant sunsets and whispering winds, where the laughter of children mingles with the bleats of goats."
+        },
+        {
+          "img": "pic-baobab-reading-village.jpg",
+          "focus": 0.27,
+          "text": "Every day after school, while the other children played, Inale sat under the broad shade of a baobab tree, her nose buried in a book."
+        },
+        {
+          "img": "pic-old-book-hands.jpg",
+          "focus": 0.55,
+          "text": "Her mother, Sarabi, brought it home from the town library. Faded pages. A torn cover. To Inale, it was a treasure chest."
+        },
+        {
+          "img": "pic-book-magic-wave.jpg",
+          "focus": 0.3,
+          "text": "She read about towering mountains, endless oceans and inventions that changed people's lives..."
+        },
+        {
+          "img": "pic-book-magic-wide.jpg",
+          "focus": 0.56,
+          "text": "...and most of all, about people who dared to dream, and made their dreams come true."
+        },
+        {
+          "img": "pic-baobab-reading.jpg",
+          "focus": 0.27,
+          "text": "One afternoon, under her favourite tree, Inale had a dream of her own. A dream so big, she didn't know if she could do it."
+        },
+        {
+          "img": "pic-book-magic-wide.jpg",
+          "focus": 0.66,
+          "kind": "end",
+          "text": "What was Inale's big dream?\nPart 2, tomorrow night."
+        }
+      ]
     },
     {
       "part": 2,
       "hook": "\"I'm just a little girl.\" Then her mother answered.",
       "segments": [
-        {"img": "book-14_1.jpg", "text": "\"I'm just a little girl.\" That's what Inale told her mother. But her mother's answer changed everything."},
-        {"img": "book-10_1.jpg", "text": "One afternoon, Inale sat under her favourite tree. Her gaze wandered to the horizon, where the sun blazed in the endless blue sky."},
-        {"img": "book-22_1.jpg", "text": "And she sighed. A deep, deep sigh."},
-        {"img": "alt-sitting-smile.jpg", "text": "Her mother noticed the faraway look in her daughter's eyes. She set down her basket, sat beside her, and placed a gentle hand on her shoulder."},
-        {"img": "book-14_1.jpg", "text": "\"What troubles you, ngwanake?\" she asked. That's Setswana for, my child."},
-        {"img": "alt-village-smile.jpg", "text": "Inale hesitated. Then it all came out at once. \"Mma, I have so many ideas. Ideas that could help our village. But they're so big. I don't know if I can make them happen. I'm just a little girl.\""},
-        {"img": "book-14_1.jpg", "text": "Her mother's face softened. She pulled Inale into a warm embrace. And then she said something Inale would never forget."},
-        {"img": "book-1_1.jpg", "text": "Part three, tomorrow night."}
+        {
+          "img": "book-14_1.jpg",
+          "text": "\"I'm just a little girl.\" That's what Inale told her mother. But her mother's answer changed everything."
+        },
+        {
+          "img": "book-10_1.jpg",
+          "text": "One afternoon, Inale sat under her favourite tree. Her gaze wandered to the horizon, where the sun blazed in the endless blue sky."
+        },
+        {
+          "img": "book-22_1.jpg",
+          "text": "And she sighed. A deep, deep sigh."
+        },
+        {
+          "img": "alt-sitting-smile.jpg",
+          "text": "Her mother noticed the faraway look in her daughter's eyes. She set down her basket, sat beside her, and placed a gentle hand on her shoulder."
+        },
+        {
+          "img": "book-14_1.jpg",
+          "text": "\"What troubles you, ngwanake?\" she asked. That's Setswana for, my child."
+        },
+        {
+          "img": "alt-village-smile.jpg",
+          "text": "Inale hesitated. Then it all came out at once. \"Mma, I have so many ideas. Ideas that could help our village. But they're so big. I don't know if I can make them happen. I'm just a little girl.\""
+        },
+        {
+          "img": "book-14_1.jpg",
+          "text": "Her mother's face softened. She pulled Inale into a warm embrace. And then she said something Inale would never forget."
+        },
+        {
+          "img": "book-1_1.jpg",
+          "text": "Part three, tomorrow night."
+        }
       ],
       "caption": "\"I'm just a little girl.\" Has your child ever said this about a big idea? 🌙\n\nPart 2 of The Story of Inale: The Dream Chaser. Inale finally tells her mother about the dream that feels too big for her.\n\nWhat would you say to Inale? Comment 💛 and tell her.\n\nSend this to a mum or dad who always knows the right words at bedtime. Follow for Part 3 tomorrow.\n\n#bedtimestories #bedtimestory #storytime #africankidlit #kidsbooks #InaleInstituteLabs"
     },
@@ -38,14 +151,38 @@
       "part": 3,
       "hook": "Even the tallest tree starts as a tiny seed.",
       "segments": [
-        {"img": "book-14_1.jpg", "text": "\"Inale, even the tallest tree starts as a tiny seed.\" That's what her mother told her. And it was only the beginning."},
-        {"img": "book-10_1.jpg", "text": "\"Dreams may seem big,\" she said, \"but they grow step by step, just like that tree. And remember, you're never alone. Your family, your friends, your whole community. We're all here to help you.\""},
-        {"img": "alt-sitting-smile.jpg", "text": "Inale looked up at her mother, her heart lifting a little. \"Do you really think I can do it?\""},
-        {"img": "book-14_1.jpg", "text": "\"I know you can,\" her mother said firmly. \"And I'll be here every step of the way.\""},
-        {"img": "book-18_1.jpg", "text": "So Inale began to talk about her idea. She read books from the local library. She watched documentaries about solar energy."},
-        {"img": "book-22_1.jpg", "text": "She learned how solar power could help communities like hers. The same sun that blazed over Serowe every single day."},
-        {"img": "alt-reading.jpg", "text": "But a dream this big needs more than books. Inale needed help. And her teacher knew exactly where to find it."},
-        {"img": "book-1_1.jpg", "text": "Part four, tomorrow night."}
+        {
+          "img": "book-14_1.jpg",
+          "text": "\"Inale, even the tallest tree starts as a tiny seed.\" That's what her mother told her. And it was only the beginning."
+        },
+        {
+          "img": "book-10_1.jpg",
+          "text": "\"Dreams may seem big,\" she said, \"but they grow step by step, just like that tree. And remember, you're never alone. Your family, your friends, your whole community. We're all here to help you.\""
+        },
+        {
+          "img": "alt-sitting-smile.jpg",
+          "text": "Inale looked up at her mother, her heart lifting a little. \"Do you really think I can do it?\""
+        },
+        {
+          "img": "book-14_1.jpg",
+          "text": "\"I know you can,\" her mother said firmly. \"And I'll be here every step of the way.\""
+        },
+        {
+          "img": "book-18_1.jpg",
+          "text": "So Inale began to talk about her idea. She read books from the local library. She watched documentaries about solar energy."
+        },
+        {
+          "img": "book-22_1.jpg",
+          "text": "She learned how solar power could help communities like hers. The same sun that blazed over Serowe every single day."
+        },
+        {
+          "img": "alt-reading.jpg",
+          "text": "But a dream this big needs more than books. Inale needed help. And her teacher knew exactly where to find it."
+        },
+        {
+          "img": "book-1_1.jpg",
+          "text": "Part four, tomorrow night."
+        }
       ],
       "caption": "\"Even the tallest tree starts as a tiny seed.\" 🌱\n\nPart 3 of The Story of Inale: The Dream Chaser. Her mother's words give Inale the courage to take her first small step.\n\nWhat do you think Inale's idea is? ☀️ the sun or 💧 water?\n\nSave this for tonight's story time, and send it to a parent whose child has a big dream. Follow for Part 4.\n\n#bedtimestories #bedtimestory #storytime #africankidlit #kidsbooks #InaleInstituteLabs"
     },
@@ -53,13 +190,34 @@
       "part": 4,
       "hook": "Her teacher knew exactly who Inale needed to meet.",
       "segments": [
-        {"img": "book-18_1.jpg", "text": "Inale's teacher knew a group in the nearby town that helped young innovators. And they were about to meet a girl with a very big idea."},
-        {"img": "alt-writing.jpg", "text": "With the support of her community, Inale's dream began to take shape. She worked hard in school, determined to learn everything she could."},
-        {"img": "book-20_1.jpg", "text": "Then her teacher connected her with that group. They gave her tools. They gave her resources. And Inale built something."},
-        {"img": "book-26_1.jpg", "text": "A small, solar-powered light. Just one. A prototype."},
-        {"img": "book-4_1.jpg", "text": "She showed it to the village. And the excitement was everywhere."},
-        {"img": "alt-solar-roof.jpg", "text": "Because everyone was thinking the same thing. If one light could shine so brightly, imagine what a whole solar plant could do."},
-        {"img": "book-1_1.jpg", "text": "Part five. The night the lights came on. Tomorrow."}
+        {
+          "img": "book-18_1.jpg",
+          "text": "Inale's teacher knew a group in the nearby town that helped young innovators. And they were about to meet a girl with a very big idea."
+        },
+        {
+          "img": "alt-writing.jpg",
+          "text": "With the support of her community, Inale's dream began to take shape. She worked hard in school, determined to learn everything she could."
+        },
+        {
+          "img": "book-20_1.jpg",
+          "text": "Then her teacher connected her with that group. They gave her tools. They gave her resources. And Inale built something."
+        },
+        {
+          "img": "book-26_1.jpg",
+          "text": "A small, solar-powered light. Just one. A prototype."
+        },
+        {
+          "img": "book-4_1.jpg",
+          "text": "She showed it to the village. And the excitement was everywhere."
+        },
+        {
+          "img": "alt-solar-roof.jpg",
+          "text": "Because everyone was thinking the same thing. If one light could shine so brightly, imagine what a whole solar plant could do."
+        },
+        {
+          "img": "book-1_1.jpg",
+          "text": "Part five. The night the lights came on. Tomorrow."
+        }
       ],
       "caption": "One small light. One very big idea. 💡\n\nPart 4 of The Story of Inale: The Dream Chaser. Inale's teacher connects her with people who help young innovators, and she builds her first solar-powered light.\n\nIf you were in Serowe that day, would you believe her? 🙋 yes / 🤔 not yet\n\nSend this to a teacher who opens doors for curious kids. Follow so you don't miss the ending tomorrow.\n\n#bedtimestories #bedtimestory #storytime #africankidlit #kidsbooks #InaleInstituteLabs"
     },
@@ -67,14 +225,38 @@
       "part": 5,
       "hook": "The night the lights came on in Serowe.",
       "segments": [
-        {"img": "book-24_1.jpg", "text": "The night the lights came on in Serowe, everyone was in the village square. And in the middle of it all stood Inale."},
-        {"img": "alt-solar-roof.jpg", "text": "With the help of her village, local engineers, and organizations that believed in her vision, Inale's dream became a reality."},
-        {"img": "book-22_1.jpg", "text": "The first solar panels were installed. And for the first time, Serowe was lit by clean, renewable energy."},
-        {"img": "book-24_1.jpg", "text": "Children ran laughing under the bright streetlights. The elders marveled at the clear, smoke-free glow in their homes."},
-        {"img": "book-14_1.jpg", "text": "Her mother hugged her tightly. \"You did it, ngwanake. You've brought light not just to our homes, but to our hearts.\""},
-        {"img": "book-26_1.jpg", "text": "Inale's story spread across Botswana, inspiring young and old to dream big, and work together."},
-        {"img": "book-6_1.jpg", "text": "Because even the smallest seed can grow into something extraordinary."},
-        {"img": "book-1_1.jpg", "text": "The Story of Inale. The Dream Chaser. Goodnight."}
+        {
+          "img": "book-24_1.jpg",
+          "text": "The night the lights came on in Serowe, everyone was in the village square. And in the middle of it all stood Inale."
+        },
+        {
+          "img": "alt-solar-roof.jpg",
+          "text": "With the help of her village, local engineers, and organizations that believed in her vision, Inale's dream became a reality."
+        },
+        {
+          "img": "book-22_1.jpg",
+          "text": "The first solar panels were installed. And for the first time, Serowe was lit by clean, renewable energy."
+        },
+        {
+          "img": "book-24_1.jpg",
+          "text": "Children ran laughing under the bright streetlights. The elders marveled at the clear, smoke-free glow in their homes."
+        },
+        {
+          "img": "book-14_1.jpg",
+          "text": "Her mother hugged her tightly. \"You did it, ngwanake. You've brought light not just to our homes, but to our hearts.\""
+        },
+        {
+          "img": "book-26_1.jpg",
+          "text": "Inale's story spread across Botswana, inspiring young and old to dream big, and work together."
+        },
+        {
+          "img": "book-6_1.jpg",
+          "text": "Because even the smallest seed can grow into something extraordinary."
+        },
+        {
+          "img": "book-1_1.jpg",
+          "text": "The Story of Inale. The Dream Chaser. Goodnight."
+        }
       ],
       "caption": "The night the lights came on in Serowe. ✨\n\nThe final part of The Story of Inale: The Dream Chaser, by One Tumelo. Even the smallest seed can grow into something extraordinary.\n\nShould Inale have a new adventure? Comment 📖 for yes.\n\nSave this for bedtime and send it to a parent raising a little dreamer. Follow for the next story.\n\n#bedtimestories #bedtimestory #storytime #africankidlit #kidsbooks #InaleInstituteLabs"
     }

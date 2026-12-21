@@ -122,11 +122,50 @@ def render_overlay(hook, label, cap):
     if cap:
         f = ImageFont.truetype(FONT, 64)
         lines = wrap(d, cap, f, W - 160)
-        lh = 80; y0 = 1480 - (len(lines) - 1) * lh // 2
+        lh = 80; y0 = 1560 - (len(lines) - 1) * lh // 2
         for i, l in enumerate(lines):
             x = (W - d.textlength(l, font=f)) / 2
             d.text((x, y0 + i * lh), l, font=f, fill=(255, 255, 255, 255), stroke_width=7, stroke_fill=(0, 0, 0, 255))
     return ov
+
+
+def probe_wh(path):
+    out = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height",
+                          "-of", "csv=p=0", path], capture_output=True, text=True).stdout.strip()
+    w, h = out.split(",")[:2]
+    return int(w), int(h)
+
+
+def build_clip_background(clip_paths, end_t, out):
+    """Animated clips in a 4:5 window over a blurred copy, each stretched to an equal slot, cross-faded.
+    Landscape clips pan slowly left to right inside the window. Clip audio is dropped."""
+    n = len(clip_paths)
+    slot = (end_t + XFADE * (n - 1)) / n
+    ins, filt = [], ""
+    for i, p in enumerate(clip_paths):
+        ins += ["-i", p]
+        src = duration(p)
+        speed = src / slot
+        cw, ch = probe_wh(p)
+        head = f"[{i}:v]setpts=PTS/{speed:.4f},fps={FPS},trim=0:{slot:.3f},setpts=PTS-STARTPTS"
+        if cw > ch:
+            # wide clip: 4:5 window panning left to right, over a blurred copy
+            wh = f"{int(ch * 4 / 5)}:{ch}"
+            x = f"(iw-{int(ch * 4 / 5)})*(0.15+0.55*t/{slot:.3f})"
+            filt += (f"{head},split[a{i}][b{i}];"
+                     f"[a{i}]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},boxblur=30:2,eq=brightness=-0.2[bg{i}];"
+                     f"[b{i}]crop={wh}:x='{x}':y=(ih-oh)/2,scale={W}:1350[fg{i}];"
+                     f"[bg{i}][fg{i}]overlay=0:285,setsar=1,format=yuv420p[s{i}];")
+        else:
+            # tall clip: fill the 9:16 frame, keeping the left third (where the character sits) in view
+            filt += (f"{head},scale=-2:{H},crop={W}:{H}:x='(iw-{W})*0.25':y=0,setsar=1,format=yuv420p[s{i}];")
+    prev, off = "s0", slot - XFADE
+    for i in range(1, n):
+        filt += f"[{prev}][s{i}]xfade=transition=fade:duration={XFADE}:offset={off:.3f}[x{i}];"
+        prev = f"x{i}"; off += slot - XFADE
+    filt += f"[{prev}]null[v]"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error"] + ins + ["-filter_complex", filt, "-map", "[v]", "-an",
+                    "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", "-t", f"{end_t:.3f}", out], check=True)
 
 
 def main():
@@ -148,7 +187,17 @@ def main():
     caps = []
     for (a, b), t in zip(spans, texts):
         caps += caption_chunks(t, a + 0.05, b - 0.15)
-    imgs = [fit_image(os.path.join(art, s["img"])) for s in segs]
+    clips = part.get("clips")
+    bgpipe = None
+    if clips:
+        anim = os.path.join(os.path.dirname(os.path.abspath(series_path)), "anim")
+        bgfile = out + ".bg.mp4"
+        build_clip_background([os.path.join(anim, c) for c in clips], end_t, bgfile)
+        bgpipe = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-i", bgfile, "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
+                                  stdout=subprocess.PIPE)
+        imgs = []
+    else:
+        imgs = [fit_image(os.path.join(art, s["img"])) for s in segs]
     vis = [(0.0 if i == 0 else spans[i][0], end_t if i == len(spans) - 1 else spans[i][1]) for i in range(len(spans))]
     label = f"PART {part['part']}"
     hook_until = 4.5
@@ -171,8 +220,15 @@ def main():
             x, y = (W - cw) // 2, (H - ch) // 2
             return imgs[i].crop((x, y, x + cw, y + ch)).resize((W, H), Image.BILINEAR)
 
-        fr = frame_of(idx)
-        if idx > 0 and t - vis[idx][0] < XFADE:
+        if bgpipe:
+            raw = bgpipe.stdout.read(W * H * 3)
+            if len(raw) < W * H * 3:
+                raw = last_raw
+            last_raw = raw
+            fr = Image.frombytes("RGB", (W, H), raw)
+        else:
+            fr = frame_of(idx)
+        if not bgpipe and idx > 0 and t - vis[idx][0] < XFADE:
             prev = frame_of(idx - 1)
             fr = Image.blend(prev, fr, (t - vis[idx][0]) / XFADE)
         cap = next((c for a, b, c in caps if a <= t < b), None)
@@ -183,6 +239,8 @@ def main():
         fr = fr.convert("RGBA"); fr.alpha_composite(ov_cache[key])
         enc.stdin.write(fr.convert("RGB").tobytes())
     enc.stdin.close(); enc.wait()
+    if bgpipe:
+        bgpipe.stdout.close(); bgpipe.wait(); os.remove(bgfile)
 
     fade_st = max(end_t - 2.0, 0)
     if narration == "-":
