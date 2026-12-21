@@ -2,16 +2,9 @@
   "series": "The Story of Inale",
   "source": "The Story of Inale: The Dream Chaser, by One Tumelo (2025). Narration keeps the book's events, names and words; only hooks and cliffhangers are added.",
   "voice": {
-    "provider": "elevenlabs",
-    "voice_id": "XrExE9yKIg1WjnnlVkGX",
-    "name": "Matilda",
-    "model_id": "eleven_multilingual_v2",
-    "settings": {
-      "stability": 0.5,
-      "similarity_boost": 0.75,
-      "style": 0.15,
-      "use_speaker_boost": true
-    }
+    "provider": "higgsfield text2speech_v2 (elevenlabs engine)",
+    "voice_id": "caeba733-3c17-43db-863e-69c7025512cd",
+    "name": "Naomi"
   },
   "parts": [
     {
@@ -106,7 +99,12 @@
           "kind": "end",
           "text": "What was Inale's big dream?\nPart 2, tomorrow night."
         }
-      ]
+      ],
+      "date": "2026-12-23",
+      "music": "village-kalimba.m4a",
+      "status": "scheduled",
+      "narration_file": "audio/part1.mp3",
+      "narration_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3ND7wQmuxGaEHFAJgse6JLRaHMT/hf_20261221_214903_cf01f3bc-c80c-4db4-9b94-404a40086255.mp3"
     },
     {
       "part": 2,
@@ -145,7 +143,62 @@
           "text": "Part three, tomorrow night."
         }
       ],
-      "caption": "\"I'm just a little girl.\" Has your child ever said this about a big idea? 🌙\n\nPart 2 of The Story of Inale: The Dream Chaser. Inale finally tells her mother about the dream that feels too big for her.\n\nWhat would you say to Inale? Comment 💛 and tell her.\n\nSend this to a mum or dad who always knows the right words at bedtime. Follow for Part 3 tomorrow.\n\n#bedtimestories #bedtimestory #storytime #africankidlit #kidsbooks #InaleInstituteLabs"
+      "caption": "\"I'm just a little girl.\" Has your child ever said this about a big idea? 🌙\n\nPart 2 of The Story of Inale: The Dream Chaser. Inale finally tells her mother about the dream that feels too big for her.\n\nWhat would you say to Inale? Comment 💛 and tell her.\n\nSend this to a mum or dad who always knows the right words at bedtime. Follow for Part 3 tomorrow.\n\n#bedtimestories #bedtimestory #storytime #africankidlit #kidsbooks #InaleInstituteLabs",
+      "carousel": [
+        {
+          "img": "pic-baobab-reading.jpg",
+          "focus": 0.3,
+          "text": "“I'm just a little girl.”\nThen her mother answered.",
+          "kind": "cover"
+        },
+        {
+          "img": "pic-baobab-reading-village.jpg",
+          "focus": 0.27,
+          "text": "One afternoon, Inale sat under her favourite tree. Her gaze wandered to the horizon, where the sun blazed in the endless blue sky."
+        },
+        {
+          "img": "book-10_1.jpg",
+          "focus": 0.5,
+          "text": "And she sighed. A deep, deep sigh."
+        },
+        {
+          "img": "book-14_1.jpg",
+          "focus": 0.5,
+          "text": "Her mother noticed the faraway look in her daughter's eyes. She set down her basket, sat beside her, and placed a gentle hand on her shoulder."
+        },
+        {
+          "img": "alt-sitting-smile.jpg",
+          "focus": 0.5,
+          "text": "“What troubles you, ngwanake?” she asked. (That's Setswana for “my child”.)"
+        },
+        {
+          "img": "alt-village-smile.jpg",
+          "focus": 0.5,
+          "text": "“Mma, I have so many ideas. Ideas that could help our village. But they're so big.”"
+        },
+        {
+          "img": "alt-writing.jpg",
+          "focus": 0.5,
+          "text": "“I don't know if I can make them happen. I'm just a little girl.”"
+        },
+        {
+          "img": "book-14_1.jpg",
+          "focus": 0.5,
+          "text": "What do you think her mother said?\nPart 3, tomorrow night.",
+          "kind": "end"
+        }
+      ],
+      "clips": [
+        "baobab-sunburst.mp4",
+        "baobab-sun-canopy.mp4",
+        "baobab-branches-sky.mp4",
+        "reading-magic-wave.mp4"
+      ],
+      "date": "2026-12-24",
+      "music": "quiet-courage.m4a",
+      "status": "scheduled",
+      "narration_file": "audio/part2.mp3",
+      "narration_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3ND7wQmuxGaEHFAJgse6JLRaHMT/hf_20261221_231230_b8858f1c-097e-44a1-86a9-1759b5af284c.mp3"
     },
     {
       "part": 3,
@@ -184,7 +237,63 @@
           "text": "Part four, tomorrow night."
         }
       ],
-      "caption": "\"Even the tallest tree starts as a tiny seed.\" 🌱\n\nPart 3 of The Story of Inale: The Dream Chaser. Her mother's words give Inale the courage to take her first small step.\n\nWhat do you think Inale's idea is? ☀️ the sun or 💧 water?\n\nSave this for tonight's story time, and send it to a parent whose child has a big dream. Follow for Part 4.\n\n#bedtimestories #bedtimestory #storytime #africankidlit #kidsbooks #InaleInstituteLabs"
+      "caption": "\"Even the tallest tree starts as a tiny seed.\" 🌱\n\nPart 3 of The Story of Inale: The Dream Chaser. Her mother's words give Inale the courage to take her first small step.\n\nWhat do you think Inale's idea is? ☀️ the sun or 💧 water?\n\nSave this for tonight's story time, and send it to a parent whose child has a big dream. Follow for Part 4.\n\n#bedtimestories #bedtimestory #storytime #africankidlit #kidsbooks #InaleInstituteLabs",
+      "carousel": [
+        {
+          "img": "pic-baobab-reading-village.jpg",
+          "focus": 0.55,
+          "text": "Even the tallest tree starts as a tiny seed.",
+          "kind": "cover"
+        },
+        {
+          "img": "pic-serowe-village.jpg",
+          "focus": 0.62,
+          "text": "“Dreams may seem big,” her mother said, “but they grow step by step, just like that tree.”"
+        },
+        {
+          "img": "book-14_1.jpg",
+          "focus": 0.5,
+          "text": "“And remember, you're never alone. Your family, your friends, your whole community. We're all here to help you.”"
+        },
+        {
+          "img": "alt-sitting-smile.jpg",
+          "focus": 0.5,
+          "text": "“Do you really think I can do it?”\n“I know you can. And I'll be here every step of the way.”"
+        },
+        {
+          "img": "book-8_1.jpg",
+          "focus": 0.5,
+          "text": "So Inale began to talk about her idea. She read books from the local library."
+        },
+        {
+          "img": "book-18_1.jpg",
+          "focus": 0.5,
+          "text": "She watched documentaries about solar energy, and learned how solar power could help communities like hers."
+        },
+        {
+          "img": "book-6_1.jpg",
+          "focus": 0.5,
+          "text": "But a dream this big needs more than books. Inale needed help."
+        },
+        {
+          "img": "pic-walking-with-book.jpg",
+          "focus": 0.5,
+          "text": "Her teacher knew exactly where to find it.\nPart 4, tomorrow night.",
+          "kind": "end"
+        }
+      ],
+      "clips": [
+        "baobab-branches-sky.mp4",
+        "baobab-sunburst.mp4",
+        "baobab-sun-canopy.mp4",
+        "reading-magic-wide.mp4",
+        "reading-magic-wave.mp4"
+      ],
+      "date": "2026-12-25",
+      "music": "seed-question.m4a",
+      "status": "scheduled",
+      "narration_file": "audio/part3.mp3",
+      "narration_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3ND7wQmuxGaEHFAJgse6JLRaHMT/hf_20261221_231229_c773aa4c-2e6b-4e5b-9e0d-a2dce0002fb3.mp3"
     },
     {
       "part": 4,
@@ -219,7 +328,57 @@
           "text": "Part five. The night the lights came on. Tomorrow."
         }
       ],
-      "caption": "One small light. One very big idea. 💡\n\nPart 4 of The Story of Inale: The Dream Chaser. Inale's teacher connects her with people who help young innovators, and she builds her first solar-powered light.\n\nIf you were in Serowe that day, would you believe her? 🙋 yes / 🤔 not yet\n\nSend this to a teacher who opens doors for curious kids. Follow so you don't miss the ending tomorrow.\n\n#bedtimestories #bedtimestory #storytime #africankidlit #kidsbooks #InaleInstituteLabs"
+      "caption": "One small light. One very big idea. 💡\n\nPart 4 of The Story of Inale: The Dream Chaser. Inale's teacher connects her with people who help young innovators, and she builds her first solar-powered light.\n\nIf you were in Serowe that day, would you believe her? 🙋 yes / 🤔 not yet\n\nSend this to a teacher who opens doors for curious kids. Follow so you don't miss the ending tomorrow.\n\n#bedtimestories #bedtimestory #storytime #africankidlit #kidsbooks #InaleInstituteLabs",
+      "carousel": [
+        {
+          "img": "book-18_1.jpg",
+          "focus": 0.5,
+          "text": "Her teacher knew exactly who Inale needed to meet.",
+          "kind": "cover"
+        },
+        {
+          "img": "alt-writing.jpg",
+          "focus": 0.5,
+          "text": "With the support of her community, Inale's dream began to take shape. She worked hard in school, determined to learn everything she could."
+        },
+        {
+          "img": "pic-walking-with-book.jpg",
+          "focus": 0.5,
+          "text": "Her teacher connected her with a group in the nearby town that helped young innovators."
+        },
+        {
+          "img": "book-20_1.jpg",
+          "focus": 0.5,
+          "text": "They gave her tools and resources to build a small solar-powered light. Just one. A prototype."
+        },
+        {
+          "img": "book-26_1.jpg",
+          "focus": 0.5,
+          "text": "When she showed it to the village, the excitement was everywhere."
+        },
+        {
+          "img": "book-4_1.jpg",
+          "focus": 0.5,
+          "text": "If one light could shine so brightly..."
+        },
+        {
+          "img": "book-22_1.jpg",
+          "focus": 0.5,
+          "text": "...imagine what a whole solar plant could do!"
+        },
+        {
+          "img": "alt-village-smile.jpg",
+          "focus": 0.5,
+          "text": "Part 5: the night the lights came on.\nTomorrow night.",
+          "kind": "end"
+        }
+      ],
+      "clips": [],
+      "date": "2026-12-26",
+      "music": "dream-keys.m4a",
+      "status": "scheduled",
+      "narration_file": "audio/part4.mp3",
+      "narration_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3ND7wQmuxGaEHFAJgse6JLRaHMT/hf_20261221_231229_f6de620d-de38-407e-93c1-b0bdb74d5f71.mp3"
     },
     {
       "part": 5,
@@ -258,7 +417,57 @@
           "text": "The Story of Inale. The Dream Chaser. Goodnight."
         }
       ],
-      "caption": "The night the lights came on in Serowe. ✨\n\nThe final part of The Story of Inale: The Dream Chaser, by One Tumelo. Even the smallest seed can grow into something extraordinary.\n\nShould Inale have a new adventure? Comment 📖 for yes.\n\nSave this for bedtime and send it to a parent raising a little dreamer. Follow for the next story.\n\n#bedtimestories #bedtimestory #storytime #africankidlit #kidsbooks #InaleInstituteLabs"
+      "caption": "The night the lights came on in Serowe. ✨\n\nThe final part of The Story of Inale: The Dream Chaser, by One Tumelo. Even the smallest seed can grow into something extraordinary.\n\nShould Inale have a new adventure? Comment 📖 for yes.\n\nSave this for bedtime and send it to a parent raising a little dreamer. Follow for the next story.\n\n#bedtimestories #bedtimestory #storytime #africankidlit #kidsbooks #InaleInstituteLabs",
+      "carousel": [
+        {
+          "img": "book-24_1.jpg",
+          "focus": 0.5,
+          "text": "The night the lights came on in Serowe.",
+          "kind": "cover"
+        },
+        {
+          "img": "alt-solar-roof.jpg",
+          "focus": 0.5,
+          "text": "With the help of her village, local engineers, and organizations that believed in her vision, Inale's dream became a reality."
+        },
+        {
+          "img": "book-22_1.jpg",
+          "focus": 0.5,
+          "text": "The first solar panels were installed. For the first time, Serowe was lit by clean, renewable energy."
+        },
+        {
+          "img": "book-24_1.jpg",
+          "focus": 0.35,
+          "text": "Children ran laughing under the bright streetlights. The elders marveled at the clear, smoke-free glow in their homes."
+        },
+        {
+          "img": "book-14_1.jpg",
+          "focus": 0.5,
+          "text": "Her mother hugged her tightly. “You did it, ngwanake. You've brought light not just to our homes, but to our hearts.”"
+        },
+        {
+          "img": "pic-book-magic-wide.jpg",
+          "focus": 0.5,
+          "text": "Inale's story spread across Botswana, inspiring young and old to dream big and work together."
+        },
+        {
+          "img": "pic-walking-with-book.jpg",
+          "focus": 0.5,
+          "text": "Because even the smallest seed can grow into something extraordinary."
+        },
+        {
+          "img": "pic-book-magic-wave.jpg",
+          "focus": 0.3,
+          "text": "The Story of Inale: The Dream Chaser, by One Tumelo.\nGoodnight.",
+          "kind": "end"
+        }
+      ],
+      "clips": [],
+      "date": "2026-12-27",
+      "music": "sunrise-marimba.m4a",
+      "status": "scheduled",
+      "narration_file": "audio/part5.mp3",
+      "narration_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3ND7wQmuxGaEHFAJgse6JLRaHMT/hf_20261221_231230_40455a91-c195-4237-b673-0f50b0e386f8.mp3"
     }
   ]
 }

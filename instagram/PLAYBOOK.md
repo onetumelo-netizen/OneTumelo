@@ -1,5 +1,19 @@
 # INALE faceless growth playbook
 
+## Story-first strategy (2026-12-22) - overrides everything below
+
+One approved a full change of strategy after 2 weeks of parenting-tip posts got almost no reach or engagement (outlier research: the "INALE story-first Instagram strategy" doc). The account now tells **The Story of Inale** itself, as a nightly narrated series in parts.
+
+- **Content:** `instagram/series/inale/series.json` holds every part: date, on-screen hook, narration segments (the book's own words plus hooks and cliffhangers), reel clips, carousel pages, caption, music, narration URL. The daily task posts exactly what is there. Never invent story events, facts or quotes.
+- **Reels = One's animations only** (`instagram/series/inale/anim/`), with the AI narrator (Higgsfield, ElevenLabs engine, voice "Naomi") and burned-in captions: `python3 instagram/tools/make_story_reel.py`. A part with no clips gets no reel.
+- **Carousels = pictures only** (book art and One's stills in `instagram/series/inale/art/`), as 8 storybook pages: `python3 instagram/tools/make_story_carousel.py`.
+- **Every part:** opens on a hook (the story, never advice), keeps one open loop every 10-15 s, ends on a cliffhanger and "Part N+1, tomorrow night". Caption ends with a one-tap prediction question about the story plus a send line for a specific person.
+- **Posting time:** every evening (bedtime), 18:47 Europe/Berlin = 19:47 Botswana.
+- **Judge it:** after the 5 parts, compare reach and views per reel with December's median (under 5), plus follows and Part 2 viewers vs Part 1.
+
+---
+
+
 The daily 7:00 task reads this file before every post, audits the draft against the checklist below, and rewrites until it passes.
 Written 2026-12-12 from research on @theafnankhalifa, @iamhoniakader, Maria Wendt's faceless-reels material, faceless-growth case studies, and this account's own numbers.
 
