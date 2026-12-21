@@ -14,6 +14,14 @@ Files in this folder:
 3. **Facts only from the kit.** Every gram, temperature, time and protein number comes from `kit_text`. Never invent protein numbers, calories, testimonials or claims about "my kids". If the kit gives no protein figure, leave protein out.
 4. **No text in AI images.** Higgsfield makes photos only. All words are set by `render.py`.
 
+## Read first: CONTENT_STRATEGY.md (2026-12-21)
+
+Before writing any slides or caption, read `CONTENT_STRATEGY.md` in this folder. Its format, hook and CTA rules override this file where they differ:
+- **Default format is now the 13-slide "This week's 5 dinners" roundup** (section A there), built from 5 kit days. The single-recipe format below is the fallback, for a day when fewer than 5 kit days are free to use.
+- Cover hooks come from its hook bank B (moment, instead-of, minus-the-effort, POV, planned-for-you). The protein number moves to caption line 2.
+- Caption follows its section C: "Follow @nutriplangang and comment PLAN…" on line 3 or 4, not only at the end.
+- Also post the finished slides as a slideshow Reel with music (section A, last bullet).
+
 ## Generating a `to_generate` entry
 
 ### a) Write the slides (5–6) as JSON in the shape `render.py` expects

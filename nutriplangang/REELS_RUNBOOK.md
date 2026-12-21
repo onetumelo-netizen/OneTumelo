@@ -6,6 +6,8 @@ Files in this folder:
 - `reels_queue.json`: one entry per Reel. `post_at` is Europe/Berlin time. `video_url` is the finished MP4 (9:16, music already mixed in, on-screen text burned in). `status` is `ready` or `posted`.
 - `reels_log.md`: one line per published Reel.
 
+**Writing new Reels for the queue:** first read `CONTENT_STRATEGY.md` (sections B, D and E): open with a situation hook, not a protein number; no more than 2 Reels in a row may start with a number; make one compilation Reel a week; follow the seasonal calendar. The posting steps below don't change: they post only what is in the queue, exactly as written.
+
 ## Hard rules
 
 1. **Account.** Every Instagram call goes through Composio with `account="nutriplangang"` (IG user id `30021319927474522`). Never touch @onetumelodreamchaser. If a response shows another username, stop and publish nothing.
