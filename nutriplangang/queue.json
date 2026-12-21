@@ -266,5 +266,173 @@
     "kit_day": 30,
     "status": "to_generate",
     "kit_text": "DAY 30 Air Fryer 4-Day Batch Cooking High-Protein\nCapstone\nDO THIS TODAY · 20 min\nExecute the 4-day capstone batch build by air frying 600 grams of chicken and 300\ngrams of vegetables. Portion into 4 sealed containers and store safely in the fridge.\nI did today's action\n4-DAY BATCH COOKING CAPSTONE SPEC\nBatch Goal: 4 Days of Pre-Portioned High-Protein Lunches\nProtein: 600g raw chicken breast -> 45g protein per container\nSide: 300g broccoli florets -> 75g per container\nCook Sequence: Chicken at 200°C for 10 min (74°C verified) -> Broccoli at 200°C for 6 min\nCooling: 10 min open steam release on counter\nStorage: Sealed glass containers at 4°C for 4 days max\nWHY THIS MATTERS\nSingle-meal prep creates daily friction, leading to missed targets when schedules get busy.\nBuilding a 4-day pre-portioned air fryer routine secures your nutrition goals on autopilot,\nlocking in your 30-day transformation.\nHOW IT WORKS\nBatch cooking in an air fryer requires staggered cooking schedules to process different\nprotein types without cross-contamination or uneven cooking times. By pairing fast-cooking\npoultry with quick-roasting vegetables and utilizing clear storage rules, you generate 4 days\nWEEK 5\nof fresh, high-protein meals in under 20 minutes of active execution. Today is your capstone\nday where you run an end-to-end batch system.\nFollow these steps to complete your 4-day batch build:\n1. Dice 600 grams of raw chicken breast and season with 5 grams paprika, 5 grams garlic\npowder, and 3 grams salt.\n2. Air fry chicken at 200°C for 10 minutes until internal probe reads 74°C; divide into 4\nequal meal containers.\n3. Air fry 300 grams of seasoned broccoli florets at 200°C for 6 minutes; divide across the\n4 containers.\n4. Seal and cool containers at room temperature for 10 minutes, then refrigerate at 4°C for\nup to 4 days.\nHere is the worked capstone example. Take 600 grams of chicken breast (yielding 180\ngrams total protein, or 45 grams per meal). Dice into 2.5 cm cubes, season with spices and\noil spray, and cook at 200°C for 10 minutes. Thermometer confirms 74°C. Place 150 grams\nof cooked chicken into each of 4 glass prep containers. Next, toss 300 grams of raw\nbroccoli florets with oil spray and cook in the hot basket at 200°C for 6 minutes. Add 75\ngrams of roasted broccoli to each container. Cover, label, and store in the fridge.\nGood looks like 4 clean, identical containers holding exactly 45 grams of protein each, ready\nfor instant reheating without food safety risks.\nThe critical error is stacking hot, sealed containers immediately in a crowded fridge, which\ntraps heat and speeds up spoilage. The fix is leaving lids unsealed for 10 minutes on the\ncounter to drop steam before snapping lids tight and chilling.\nPRO TIP\nReheat your prepped containers in the air fryer at 160°C for 3 minutes instead of\nmicrowaving to restore original surface crispness.\nACCOUNTABILITY\nAre your 4 capstone meal containers prepped, portioned, and stored safely in the fridge?"
+  },
+  {
+    "date": null,
+    "slug": "roundup01-stronger-you",
+    "kit_day": null,
+    "kit_days": [
+      2,
+      8,
+      10,
+      15,
+      18
+    ],
+    "format": "roundup",
+    "status": "awaiting_approval",
+    "note": "Rendered 2026-12-21. Finished slides are in the Composio workbench at /mnt/files/np/r01/slides/r01_01..13.jpg (Higgsfield media ids below). Post only after One says when.",
+    "rendered_slide_media_ids": [
+      "d94de95a-6d89-4a8a-a88f-20a3d26c61e9",
+      "47cd0a32-e6a9-4623-9036-f0cc06c6d51b",
+      "116a77a7-a6a2-4056-84a4-aa1dfd78ee13",
+      "31456441-62c6-476b-a6a9-2a2861a369df",
+      "1c9bf6a4-88d8-4fe5-898c-69cf82ce0936",
+      "98f554e2-1fda-42fb-838d-3c6252e20f5d",
+      "133ca49c-ef6e-4f5a-8571-68af09c702f9",
+      "c0794284-8b15-4c1e-b61a-191de85c76d1",
+      "b37d81aa-1aee-4924-ab12-ebca567a86d2",
+      "9b30a348-d54f-41c6-aac8-a410f30d6546",
+      "ac5648a7-7595-4c8f-9019-6eddf9387ba3",
+      "cb76ad44-5ccd-4a40-b026-b6dd6a054e9d",
+      "3c005239-c5da-4f30-baab-bdf4dda78555"
+    ],
+    "slides": [
+      {
+        "kind": "cover",
+        "photo": "https://d8j0ntlcm91z4.cloudfront.net/user_3ND7wQmuxGaEHFAJgse6JLRaHMT/hf_20261221_194805_5bea054f-814b-4559-b6b3-f87bf514378a.png",
+        "kicker": "NEW YEAR  ·  AIR FRYER",
+        "title": "5 dinners for a stronger you in 2027",
+        "pill": "34 g+ protein each  ·  11 min or less"
+      },
+      {
+        "kind": "card",
+        "photo": "https://d8j0ntlcm91z4.cloudfront.net/user_3ND7wQmuxGaEHFAJgse6JLRaHMT/hf_20261221_194805_5bea054f-814b-4559-b6b3-f87bf514378a.png",
+        "label": "DINNER 1 OF 5",
+        "head": "Garlic paprika chicken breast"
+      },
+      {
+        "kind": "card",
+        "photo": "https://d8j0ntlcm91z4.cloudfront.net/user_3ND7wQmuxGaEHFAJgse6JLRaHMT/hf_20261221_194805_f3ed73d3-4400-467c-a0ea-b4a72a9f356e.png",
+        "label": "DINNER 1 OF 5",
+        "head": "46 g protein  ·  11 min",
+        "items": [
+          "220 g chicken breast, pounded to 2 cm",
+          "½ tsp salt, ½ tsp garlic powder, ½ tsp smoked paprika",
+          "2 g oil spray"
+        ],
+        "body": "Preheat 190°C. Cook 11 min, flip at 6. Done at 74°C.",
+        "tip": "Rest it 3 min before you cut, or the juices run out."
+      },
+      {
+        "kind": "card",
+        "photo": "https://d8j0ntlcm91z4.cloudfront.net/user_3ND7wQmuxGaEHFAJgse6JLRaHMT/hf_20261221_194807_960f8de3-e296-499a-abdb-83fd18539d47.png",
+        "label": "DINNER 2 OF 5",
+        "head": "Steak and pepper bowl"
+      },
+      {
+        "kind": "card",
+        "photo": "https://d8j0ntlcm91z4.cloudfront.net/user_3ND7wQmuxGaEHFAJgse6JLRaHMT/hf_20261221_194807_05e69868-5323-4867-a8b7-3a569607c772.png",
+        "label": "DINNER 2 OF 5",
+        "head": "42 g protein  ·  7 min",
+        "items": [
+          "220 g sirloin in 2 cm cubes, patted dry",
+          "150 g sliced bell peppers",
+          "1 tsp olive oil, ½ tsp garlic powder, ½ tsp smoked paprika, ¼ tsp salt"
+        ],
+        "body": "Preheat 200°C. Single layer, 7 min, shake at 4. Serve over rice or greens.",
+        "tip": "Add any wet sauce after cooking, never before."
+      },
+      {
+        "kind": "card",
+        "photo": "https://d8j0ntlcm91z4.cloudfront.net/user_3ND7wQmuxGaEHFAJgse6JLRaHMT/hf_20261221_194807_ff66b4c0-5bfc-4d49-9487-79fc47775c1d.png",
+        "label": "DINNER 3 OF 5",
+        "head": "Turkey and spinach meatballs"
+      },
+      {
+        "kind": "card",
+        "photo": "https://d8j0ntlcm91z4.cloudfront.net/user_3ND7wQmuxGaEHFAJgse6JLRaHMT/hf_20261221_194808_d3c642c0-f6eb-45e4-899e-4f0e92ff72e6.png",
+        "label": "DINNER 3 OF 5",
+        "head": "40 g protein per batch  ·  10 min",
+        "items": [
+          "200 g lean (93%) ground turkey",
+          "40 g finely chopped spinach",
+          "2 tbsp egg whites",
+          "½ tsp garlic, ½ tsp onion powder, ¼ tsp salt"
+        ],
+        "body": "Roll 6 equal balls. 190°C for 10 min. Done at 74°C.",
+        "tip": "Weigh them: 40 g each so none dry out."
+      },
+      {
+        "kind": "card",
+        "photo": "https://d8j0ntlcm91z4.cloudfront.net/user_3ND7wQmuxGaEHFAJgse6JLRaHMT/hf_20261221_194808_825b5891-80b7-4f91-9599-938c78fa21b1.png",
+        "label": "DINNER 4 OF 5",
+        "head": "Lemon garlic salmon"
+      },
+      {
+        "kind": "card",
+        "photo": "https://d8j0ntlcm91z4.cloudfront.net/user_3ND7wQmuxGaEHFAJgse6JLRaHMT/hf_20261221_194808_05d7f8dc-c616-4073-b013-3de4acbb64e3.png",
+        "label": "DINNER 4 OF 5",
+        "head": "34 g protein per fillet  ·  8 min",
+        "items": [
+          "2 skin-on salmon fillets, 170 g each, pressed dry",
+          "Oil spray, 2 g salt, 2 g garlic powder",
+          "Zest of ½ lemon"
+        ],
+        "body": "Skin-side down, 200°C for 8 min. No flip. Done at 63°C.",
+        "tip": "Keep the skin on. It keeps the fish moist."
+      },
+      {
+        "kind": "card",
+        "photo": "https://d8j0ntlcm91z4.cloudfront.net/user_3ND7wQmuxGaEHFAJgse6JLRaHMT/hf_20261221_194809_abaa84b6-5a23-48f8-afce-193f2f4c35f1.png",
+        "label": "DINNER 5 OF 5",
+        "head": "Greek yogurt shrimp skewers"
+      },
+      {
+        "kind": "card",
+        "photo": "https://d8j0ntlcm91z4.cloudfront.net/user_3ND7wQmuxGaEHFAJgse6JLRaHMT/hf_20261221_194809_bc1df2b3-bbbe-4122-ab5b-8627ba23895a.png",
+        "label": "DINNER 5 OF 5",
+        "head": "45 g protein  ·  5 min",
+        "items": [
+          "200 g raw shrimp, peeled and dried",
+          "50 g plain 0% Greek yogurt",
+          "1 garlic clove, 2 g smoked paprika, lemon juice"
+        ],
+        "body": "Thread on soaked skewers. 200°C for 3 min, flip, 2 min more.",
+        "tip": "Set a 5-minute timer. Longer makes them rubbery."
+      },
+      {
+        "kind": "card",
+        "photo": "https://d8j0ntlcm91z4.cloudfront.net/user_3ND7wQmuxGaEHFAJgse6JLRaHMT/hf_20261221_194807_05e69868-5323-4867-a8b7-3a569607c772.png",
+        "label": "SHOPPING LIST",
+        "head": "Everything for all 5",
+        "items": [
+          "Chicken breast 220 g · sirloin 220 g · lean turkey 200 g",
+          "2 salmon fillets · raw shrimp 200 g",
+          "Bell peppers 150 g · spinach 40 g · 1 lemon · garlic",
+          "Plain 0% Greek yogurt · egg whites",
+          "Garlic + onion powder · smoked paprika · salt · oil spray"
+        ]
+      },
+      {
+        "kind": "cta",
+        "kicker": "WANT 30 DAYS LIKE THIS?",
+        "title": "Be the mom who never asks \"what's for dinner?\"",
+        "bullets": [
+          "A new high-protein dinner each day, 10–25 min",
+          "Printable planner, wall chart + tracker",
+          "A4 + US Letter PDF, instant download"
+        ],
+        "cta": "Comment PLAN for the link",
+        "page": [
+          2,
+          1,
+          "Air Fryer 15-Minute Garlic Paprika Chicken Breast",
+          "Pound one 200g chicken breast to an even 2 cm thickness. Season, air fry at 190°C for 11-12 min with a mid-way flip.",
+          "20 min"
+        ]
+      }
+    ],
+    "caption": "5 dinners for a stronger you in 2027 💪\nEvery one is 34 g+ protein and 11 minutes or less in the air fryer.\n\nFollow @nutriplangang and comment PLAN. I'll send you 5 free high-protein air fryer dinners + a shopping list 💌\n\nThe version of you that feels strong in January isn't only built at the gym. It's built at 6 pm on a Tuesday, when dinner is already decided.\n\n1. Garlic paprika chicken breast: 46 g protein, 11 min\n2. Steak and pepper bowl: 42 g, 7 min\n3. Turkey and spinach meatballs: 40 g per batch, 10 min\n4. Lemon garlic salmon: 34 g per fillet, 8 min\n5. Greek yogurt shrimp skewers: 45 g, 5 min\n\nFull recipe on every card, shopping list on slide 12. Save it for your first week back.\n\nSend it to the friend who's making 2027 her strong year.\n\n#highproteinmeals #airfryerrecipes #highproteindinner #mealprepformoms #newyearnewme #easydinnerideas #familydinnerideas",
+    "first_comment": "Want the full 30 days? Follow and comment PLAN 👇"
   }
 ]

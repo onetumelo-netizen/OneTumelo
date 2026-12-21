@@ -58,6 +58,8 @@ Counter-example: @thebigmansworld's "31 days – 31 high-protein air fryer recip
 
 ### B. Hook bank (rotate; never the same type two posts in a row)
 
+**One's direction (2026-12-21): every hook promises a transformation people want from eating high-protein meals and speaks to who they want to be at the end.** Examples used in the first batch: "5 dinners for a stronger you in 2027" · "Future you doesn't eat dry chicken." · "Strong women eat steak on a Tuesday." · "Be the mom who has dinner handled by 6." · "Your strongest year starts with tonight's dinner." · "From takeaway queen to 5-minute dinner queen." Keep the promise to identity and feeling (strong, in control, dinner handled). Never promise weight loss, kilos or medical results: the kit doesn't support them. The types below are the ways to frame that transformation.
+
 Facts only from the kit. No first-person claims that aren't true for a faceless page ("I stopped eating bread", "my kids", "as a mom of 3").
 
 - **Moment / reset:** "5 dinners to get back on track after the holidays" · "Back-to-normal dinners for the first week of January"
