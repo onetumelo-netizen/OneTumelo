@@ -17,3 +17,4 @@
 | 2026-12-21 11:47 | reel13-egg-frittata | Air fryer high-protein egg frittata | https://www.instagram.com/reel/DhNTJeHqi1l/ |
 | 2026-12-21 17:47 | reel14-crispy-pork-strips | Crispy air fryer pork chop strips | https://www.instagram.com/reel/DhN8V6au4Ei/ |
 | 2026-12-22 11:47 | reel15-future-you-chicken | Future you doesn't eat dry chicken | https://www.instagram.com/reel/DhP37ONAa5o/ |
+| 2026-12-22 17:47 | reel16-strong-women-steak | Strong women eat steak on a Tuesday | https://www.instagram.com/reel/DhQhMfEBLCK/ |
