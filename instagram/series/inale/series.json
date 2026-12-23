@@ -102,9 +102,11 @@
       ],
       "date": "2026-12-23",
       "music": "village-kalimba.m4a",
-      "status": "scheduled",
+      "status": "posted",
       "narration_file": "audio/part1.mp3",
-      "narration_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3ND7wQmuxGaEHFAJgse6JLRaHMT/hf_20261221_214903_cf01f3bc-c80c-4db4-9b94-404a40086255.mp3"
+      "narration_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3ND7wQmuxGaEHFAJgse6JLRaHMT/hf_20261221_214903_cf01f3bc-c80c-4db4-9b94-404a40086255.mp3",
+      "carousel_permalink": "https://www.instagram.com/p/DhTNU7BIfJo/",
+      "reel_skipped": "2026-12-23: narration_url host (cloudfront) blocked from the cloud run, narration mp3 not in repo"
     },
     {
       "part": 2,
