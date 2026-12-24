@@ -198,9 +198,11 @@
       ],
       "date": "2026-12-24",
       "music": "quiet-courage.m4a",
-      "status": "scheduled",
+      "status": "posted",
       "narration_file": "audio/part2.mp3",
-      "narration_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3ND7wQmuxGaEHFAJgse6JLRaHMT/hf_20261221_231230_b8858f1c-097e-44a1-86a9-1759b5af284c.mp3"
+      "narration_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3ND7wQmuxGaEHFAJgse6JLRaHMT/hf_20261221_231230_b8858f1c-097e-44a1-86a9-1759b5af284c.mp3",
+      "reel_permalink": null,
+      "carousel_permalink": "https://www.instagram.com/p/DhVyLXyoW5v/"
     },
     {
       "part": 3,
