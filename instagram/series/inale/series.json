@@ -295,9 +295,11 @@
       ],
       "date": "2026-12-25",
       "music": "seed-question.m4a",
-      "status": "scheduled",
+      "status": "posted",
       "narration_file": "audio/part3.mp3",
-      "narration_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3ND7wQmuxGaEHFAJgse6JLRaHMT/hf_20261221_231229_c773aa4c-2e6b-4e5b-9e0d-a2dce0002fb3.mp3"
+      "narration_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3ND7wQmuxGaEHFAJgse6JLRaHMT/hf_20261221_231229_c773aa4c-2e6b-4e5b-9e0d-a2dce0002fb3.mp3",
+      "carousel_permalink": "https://www.instagram.com/p/DhYW6W4HdIv/",
+      "reel_permalink": null
     },
     {
       "part": 4,

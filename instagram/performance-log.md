@@ -34,8 +34,10 @@ Metrics are lifetime values read from Instagram Insights at the time of the next
 | 2026-12-20 | day05 | Carousel ([link](https://www.instagram.com/p/DhKOMlSDdI7/)) | 3 | 9 | 1 | 0 | 0 | 0 | 0 (114 → 114) | Same caption as reel; no music (API limit). |
 | 2026-12-23 | inale-p1 | Reel | n/a | n/a | n/a | n/a | n/a | n/a | n/a | reel skipped: narration mp3 not in repo and its download host (d8j0ntlcm91z4.cloudfront.net) is blocked from the cloud run |
 | 2026-12-23 | inale-p1 | Carousel ([link](https://www.instagram.com/p/DhTNU7BIfJo/)) | 3 | 3 | 1 | 0 | 0 | 0 | 0 (114 → 114) | Story of Inale Part 1, hook: One girl in Serowe stood out. Not for being loud., storybook carousel from pictures |
-| 2026-12-24 | inale-p2 | Reel | | | | | | | | reel skipped: narration mp3 not in repo and its download host (d8j0ntlcm91z4.cloudfront.net) is blocked from the cloud run |
-| 2026-12-24 | inale-p2 | Carousel ([link](https://www.instagram.com/p/DhVyLXyoW5v/)) | | | | | | | | Story of Inale Part 2, hook: "I'm just a little girl." Then her mother answered., storybook carousel from pictures |
+| 2026-12-24 | inale-p2 | Reel | n/a | n/a | n/a | n/a | n/a | n/a | n/a | reel skipped: narration mp3 not in repo and its download host (d8j0ntlcm91z4.cloudfront.net) is blocked from the cloud run |
+| 2026-12-24 | inale-p2 | Carousel ([link](https://www.instagram.com/p/DhVyLXyoW5v/)) | 2 | 2 | 0 | 0 | 0 | 0 | 0 (114 → 114) | Story of Inale Part 2, hook: "I'm just a little girl." Then her mother answered., storybook carousel from pictures |
+| 2026-12-25 | inale-p3 | Reel | n/a | n/a | n/a | n/a | n/a | n/a | n/a | reel skipped: narration mp3 not in repo and its download host (d8j0ntlcm91z4.cloudfront.net) is blocked from the cloud run |
+| 2026-12-25 | inale-p3 | Carousel ([link](https://www.instagram.com/p/DhYW6W4HdIv/)) | | | | | | | | Story of Inale Part 3, hook: Even the tallest tree starts as a tiny seed., storybook carousel from pictures |
 
 ## Music used
 
