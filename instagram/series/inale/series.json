@@ -382,9 +382,11 @@
       "clips": [],
       "date": "2026-12-26",
       "music": "dream-keys.m4a",
-      "status": "scheduled",
+      "status": "posted",
       "narration_file": "audio/part4.mp3",
-      "narration_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3ND7wQmuxGaEHFAJgse6JLRaHMT/hf_20261221_231229_f6de620d-de38-407e-93c1-b0bdb74d5f71.mp3"
+      "narration_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3ND7wQmuxGaEHFAJgse6JLRaHMT/hf_20261221_231229_f6de620d-de38-407e-93c1-b0bdb74d5f71.mp3",
+      "reel_permalink": null,
+      "carousel_permalink": "https://www.instagram.com/p/Dha7uxvnWDy/"
     },
     {
       "part": 5,

@@ -38,6 +38,8 @@ Metrics are lifetime values read from Instagram Insights at the time of the next
 | 2026-12-24 | inale-p2 | Carousel ([link](https://www.instagram.com/p/DhVyLXyoW5v/)) | 3 | 3 | 0 | 0 | 0 | 0 | 0 (114 → 114) | Story of Inale Part 2, hook: "I'm just a little girl." Then her mother answered., storybook carousel from pictures |
 | 2026-12-25 | inale-p3 | Reel | n/a | n/a | n/a | n/a | n/a | n/a | n/a | reel skipped: narration mp3 not in repo and its download host (d8j0ntlcm91z4.cloudfront.net) is blocked from the cloud run |
 | 2026-12-25 | inale-p3 | Carousel ([link](https://www.instagram.com/p/DhYW6W4HdIv/)) | 1 | 1 | 0 | 0 | 0 | 0 | 0 (114 → 114) | Story of Inale Part 3, hook: Even the tallest tree starts as a tiny seed., storybook carousel from pictures |
+| 2026-12-26 | inale-p4 | Reel | n/a | n/a | n/a | n/a | n/a | n/a | n/a | reel skipped: Part 4 has no clips listed in series.json |
+| 2026-12-26 | inale-p4 | Carousel ([link](https://www.instagram.com/p/Dha7uxvnWDy/)) | | | | | | | | Story of Inale Part 4, hook: Her teacher knew exactly who Inale needed to meet., storybook carousel from pictures |
 
 ## Music used
 
