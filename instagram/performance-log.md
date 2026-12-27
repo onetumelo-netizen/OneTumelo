@@ -40,6 +40,8 @@ Metrics are lifetime values read from Instagram Insights at the time of the next
 | 2026-12-25 | inale-p3 | Carousel ([link](https://www.instagram.com/p/DhYW6W4HdIv/)) | 1 | 1 | 0 | 0 | 0 | 0 | 0 (114 → 114) | Story of Inale Part 3, hook: Even the tallest tree starts as a tiny seed., storybook carousel from pictures |
 | 2026-12-26 | inale-p4 | Reel | n/a | n/a | n/a | n/a | n/a | n/a | n/a | reel skipped: Part 4 has no clips listed in series.json |
 | 2026-12-26 | inale-p4 | Carousel ([link](https://www.instagram.com/p/Dha7uxvnWDy/)) | 3 | 3 | 0 | 0 | 0 | 0 | 0 (114 → 114) | Story of Inale Part 4, hook: Her teacher knew exactly who Inale needed to meet., storybook carousel from pictures |
+| 2026-12-27 | inale-p5 | Reel | n/a | n/a | n/a | n/a | n/a | n/a | n/a | reel skipped: Part 5 has no clips listed in series.json |
+| 2026-12-27 | inale-p5 | Carousel ([link](https://www.instagram.com/p/DhdgiCWHRCS/)) | | | | | | | | Story of Inale Part 5, hook: The night the lights came on in Serowe., storybook carousel from pictures |
 
 ## Music used
 
